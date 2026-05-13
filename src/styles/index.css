@@ -1,0 +1,86 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+@import "shadcn/tailwind.css";
+
+:root {
+    --background: var(--color-lightest-gray);
+    --foreground: var(--color-black);
+    --card: var(--color-white);
+    --card-foreground: var(--color-black);
+    --popover: var(--color-white);
+    --popover-foreground: var(--color-black);
+    --primary: var(--color-mid-blue);
+    --primary-foreground: var(--color-lightest-gray);
+    --secondary: var(--color-light-gray);
+    --secondary-foreground: var(--color-black);
+    --muted: var(--color-lighter-gray);
+    --muted-foreground: var(--color-dark-gray);
+    --accent: var(--color-lighter-gray);
+    --accent-foreground: var(--color-black);
+    --destructive: var(--color-destructive);
+    --destructive-foreground: var(--color-white);
+    --border: var(--color-default-gray);
+    --input: var(--color-light-gray);
+    --ring: var(--color-mid-blue);
+    --chart-1: oklch(0.824 0.048 269.8);
+    --chart-2: oklch(0.638 0.157 269.8);
+    --chart-3: oklch(0.561 0.188 269.8);
+    --chart-4: var(--color-mid-blue);
+    --chart-5: oklch(0.439 0.142 269.8);
+    --radius: 0.625rem;
+    --sidebar: var(--color-white);
+    --sidebar-foreground: var(--color-darkest-gray);
+    --sidebar-primary: var(--color-mid-blue);
+    --sidebar-primary-foreground: var(--color-white);
+    --sidebar-accent: color-mix(in srgb, var(--color-light-gray) 50%, transparent);
+    --sidebar-accent-foreground: var(--color-black);
+    --sidebar-border: var(--color-default-gray);
+    --sidebar-ring: var(--color-mid-blue);
+}
+
+.dark {
+    --background: var(--color-black);
+    --foreground: var(--color-lightest-gray);
+    --card: var(--color-black-gray);
+    --card-foreground: var(--color-lightest-gray);
+    --popover: var(--color-black-gray);
+    --popover-foreground: var(--color-lightest-gray);
+    --primary: var(--color-mid-blue);
+    --primary-foreground: var(--color-white);
+    --secondary: var(--color-darkest-gray);
+    --secondary-foreground: var(--color-lightest-gray);
+    --muted: var(--color-darkest-gray);
+    --muted-foreground: var(--color-dark-gray);
+    --accent: var(--color-darkest-gray);
+    --accent-foreground: var(--color-lightest-gray);
+    --destructive: var(--color-red);
+    --border: var(--color-darkest-gray);
+    --input: var(--color-darker-gray);
+    --ring: var(--color-mid-blue);
+    --chart-1: oklch(0.732 0.048 269.8);
+    --chart-2: oklch(0.638 0.157 269.8);
+    --chart-3: oklch(0.561 0.188 269.8);
+    --chart-4: var(--color-mid-blue);
+    --chart-5: oklch(0.439 0.142 269.8);
+    --sidebar: var(--color-black);
+    --sidebar-foreground: var(--color-lighter-gray);
+    --sidebar-primary: var(--color-mid-blue);
+    --sidebar-primary-foreground: var(--color-white);
+    --sidebar-accent: var(--color-darkest-gray);
+    --sidebar-accent-foreground: var(--color-lightest-gray);
+    --sidebar-border: var(--color-darkest-gray);
+    --sidebar-ring: var(--color-mid-blue);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
